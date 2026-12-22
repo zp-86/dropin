@@ -1,0 +1,90 @@
+import RinkData
+import SwiftUI
+
+extension Color {
+    static let card = Color(red: 0.110, green: 0.110, blue: 0.118)
+    static let muted = Color(red: 0.631, green: 0.631, blue: 0.651)
+    static let faded = Color(red: 0.557, green: 0.557, blue: 0.576)
+    static let past = Color(red: 0.086, green: 0.086, blue: 0.094)
+    static let general = Color(red: 0.282, green: 0.282, blue: 0.290)
+    static let closed = Color(red: 1.000, green: 0.541, blue: 0.502)
+}
+
+enum Metrics {
+    static let margin: CGFloat = 20
+    static let hourWidth: CGFloat = 72
+}
+
+struct PillStyle: ButtonStyle {
+    var isSelected = false
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.subheadline.weight(.medium))
+            .lineLimit(1)
+            .padding(.horizontal, 16)
+            .frame(minHeight: 44)
+            .foregroundStyle(isSelected ? Color.black : Color.white)
+            .background(isSelected ? Color.white : Color.card, in: .capsule)
+            .opacity(configuration.isPressed ? 0.7 : 1)
+            .contentShape(.capsule)
+    }
+}
+
+struct RowPressStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .contentShape(.rect)
+            .opacity(configuration.isPressed ? 0.6 : 1)
+    }
+}
+
+extension Day {
+    func title(relativeTo today: Day) -> String {
+        if self == today { return "Today" }
+        if self == today.adding(1) { return "Tomorrow" }
+        return start.formatted(Self.style.weekday(.wide).month(.abbreviated).day())
+    }
+
+    func shortTitle(relativeTo today: Day) -> String {
+        if self == today { return "Today" }
+        return start.formatted(Self.style.weekday(.abbreviated).month(.abbreviated).day())
+    }
+
+    var weekdayName: String { start.formatted(Self.style.weekday(.abbreviated)) }
+    var spoken: String { start.formatted(Self.style.weekday(.wide).month(.wide).day()) }
+
+    private static var style: Date.FormatStyle {
+        Date.FormatStyle(locale: Locale(identifier: "en_CA"), calendar: Toronto.calendar, timeZone: Toronto.timeZone)
+    }
+}
+
+extension Rink {
+    var surfaceSummary: String {
+        if isIndoor { return "Indoor arena" }
+        var parts: [String] = []
+        if surfaces.contains(.outdoorBoards) { parts.append("with boards") }
+        if surfaces.contains(.outdoorOpen) { parts.append("without boards") }
+        let rink = parts.isEmpty ? "" : "Outdoor ice " + parts.joined(separator: " and ")
+        guard surfaces.contains(.trail) else { return rink.isEmpty ? "Outdoor rink" : rink }
+        return rink.isEmpty ? "Skating trail" : rink + ", skating trail"
+    }
+
+    var shortSurface: String {
+        if isIndoor { return "indoor" }
+        if surfaces.contains(.outdoorBoards) { return "with boards" }
+        if surfaces.contains(.outdoorOpen) { return "no boards" }
+        return surfaces.contains(.trail) ? "trail" : "outdoor"
+    }
+}
+
+extension Session {
+    var place: String {
+        guard let surface else { return "Outdoor" }
+        return isSurfaceInferred ? "Usually " + surface.label.lowercased() : surface.label
+    }
+
+    var spoken: String {
+        "\(activity.title), \(ageLabel), \(timeLabel), \(place)"
+    }
+}
