@@ -5,3 +5,4 @@ xcuserdata/
 *.xcuserstate
 .claude/
 .build/
+Config/Signing.xcconfig
