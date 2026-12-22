@@ -12,7 +12,7 @@ struct RootView: View {
             Tab("Find", systemImage: "clock") {
                 FindView()
             }
-            Tab("Rinks", systemImage: "sportscourt") {
+            Tab("Rinks", systemImage: "hockey.puck") {
                 RinksView()
             }
         }
@@ -24,4 +24,11 @@ struct RootView: View {
             Task { await store.refreshAlerts() }
         }
     }
+}
+
+#Preview("Schedule") {
+    RootView()
+        .environment(AppStore())
+        .preferredColorScheme(.dark)
+        .tint(.white)
 }

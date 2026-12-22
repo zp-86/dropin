@@ -211,3 +211,14 @@ private struct SessionRow: View {
         .accessibilityLabel((isOver ? "Over. " : "") + session.spoken)
     }
 }
+
+#Preview("Rink") {
+    NavigationStack {
+        if let rink = RinkRepository.bundledRinks().first(where: { $0.id == 189 }) {
+            RinkDetailView(rink: rink)
+        }
+    }
+    .environment(AppStore())
+    .preferredColorScheme(.dark)
+    .tint(.white)
+}

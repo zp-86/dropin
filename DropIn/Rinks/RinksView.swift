@@ -95,3 +95,10 @@ private struct RinkRow: View {
         .accessibilityElement(children: .combine)
     }
 }
+
+#Preview("Rinks") {
+    RinksView()
+        .environment(AppStore())
+        .preferredColorScheme(.dark)
+        .tint(.white)
+}

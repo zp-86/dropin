@@ -12,7 +12,7 @@ extension Color {
 
 enum Metrics {
     static let margin: CGFloat = 20
-    static let hourWidth: CGFloat = 72
+    static let hourWidth: CGFloat = 84
 }
 
 struct PillStyle: ButtonStyle {
@@ -62,10 +62,12 @@ extension Day {
 extension Rink {
     var surfaceSummary: String {
         if isIndoor { return "Indoor arena" }
-        var parts: [String] = []
-        if surfaces.contains(.outdoorBoards) { parts.append("with boards") }
-        if surfaces.contains(.outdoorOpen) { parts.append("without boards") }
-        let rink = parts.isEmpty ? "" : "Outdoor ice " + parts.joined(separator: " and ")
+        let rink = switch (surfaces.contains(.outdoorBoards), surfaces.contains(.outdoorOpen)) {
+        case (true, true): "Outdoor ice, with and without boards"
+        case (true, false): "Outdoor ice with boards"
+        case (false, true): "Outdoor ice without boards"
+        case (false, false): ""
+        }
         guard surfaces.contains(.trail) else { return rink.isEmpty ? "Outdoor rink" : rink }
         return rink.isEmpty ? "Skating trail" : rink + ", skating trail"
     }

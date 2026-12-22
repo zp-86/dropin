@@ -232,6 +232,14 @@ private struct SessionBlock: View {
     let action: () -> Void
     @ScaledMetric(relativeTo: .footnote) private var height: CGFloat = 44
 
+    private static let inset: CGFloat = 8
+
+    private var time: String {
+        width < 112
+            ? ClockTime.label(session.start, showsPeriod: false) + "–" + ClockTime.label(session.end, showsPeriod: false)
+            : session.timeLabel
+    }
+
     private var fill: Color {
         if isOver || isClosed { return .past }
         return session.activity.group == .general ? .general : .white
@@ -249,23 +257,24 @@ private struct SessionBlock: View {
 
     var body: some View {
         let width = width
+        let inset = Self.inset
         Button(action: action) {
             VStack(alignment: .leading, spacing: 1) {
                 Text(title)
                     .font(.footnote.weight(.semibold))
                     .strikethrough(isClosed)
-                Text(session.timeLabel)
+                Text(time)
                     .font(.caption)
                     .monospacedDigit()
             }
             .lineLimit(1)
-            .fixedSize()
+            .modifier(CappedWidth(limit: max(0, width - inset * 2)))
             .visualEffect { content, proxy in
                 let x = proxy.frame(in: .scrollView(axis: .horizontal)).minX
-                let room = max(0, width - 24 - proxy.size.width)
-                return content.offset(x: min(max(0, 12 - x), room))
+                let room = max(0, width - inset * 2 - proxy.size.width)
+                return content.offset(x: min(max(0, inset - x), room))
             }
-            .padding(.horizontal, 12)
+            .padding(.horizontal, inset)
             .frame(width: max(24, width), height: height, alignment: .leading)
             .foregroundStyle(ink)
             .background(fill)
@@ -274,5 +283,27 @@ private struct SessionBlock: View {
         }
         .buttonStyle(RowPressStyle())
         .accessibilityLabel((isClosed ? "Closed. " : isOver ? "Over. " : "") + session.spoken)
+    }
+}
+
+private struct CappedWidth: ViewModifier {
+    let limit: CGFloat
+
+    func body(content: Content) -> some View {
+        CappedLayout(limit: limit) { content }
+    }
+}
+
+private nonisolated struct CappedLayout: Layout {
+    let limit: CGFloat
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        guard let view = subviews.first else { return .zero }
+        let ideal = view.sizeThatFits(.unspecified)
+        return CGSize(width: min(ideal.width, limit), height: ideal.height)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        subviews.first?.place(at: bounds.origin, proposal: ProposedViewSize(width: bounds.width, height: bounds.height))
     }
 }

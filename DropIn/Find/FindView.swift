@@ -303,3 +303,10 @@ private struct MomentSheet: View {
         .presentationDetents([components == .date ? .height(480) : .height(320)])
     }
 }
+
+#Preview("Find") {
+    FindView()
+        .environment(AppStore())
+        .preferredColorScheme(.dark)
+        .tint(.white)
+}
