@@ -106,12 +106,22 @@ func fixture(_ name: String) throws -> Data {
         #expect(try CityFeeds.daily(Data(json.utf8), rinkID: 1).count == 1)
     }
 
+    @Test func savedDirectoryPicksUpNewPhotos() throws {
+        let bundled = RinkRepository.bundledRinks()
+        var saved = bundled
+        for index in saved.indices { saved[index].photo = nil }
+        saved.append(Rink(id: -1, name: "New", address: "", latitude: 0, longitude: 0, isIndoor: false, photo: "x"))
+        let merged = RinkRepository.applyingPhotos(from: bundled, to: saved)
+        #expect(Array(merged.dropLast()) == bundled)
+        #expect(merged.last?.photo == "x")
+    }
+
     @Test func bundledDirectoryIsComplete() {
         let rinks = RinkRepository.bundledRinks()
         #expect(rinks.count == 105)
         #expect(Set(rinks.map(\.id)).count == 105)
         #expect(rinks.allSatisfy { !$0.address.isEmpty && !$0.surfaces.isEmpty })
-        #expect(rinks.allSatisfy { $0.photo?.hasSuffix("/rink.jpg") ?? true })
+        #expect(rinks.allSatisfy { $0.photo?.hasPrefix("https://www.toronto.ca/ext/pfr/img/\($0.id)/") ?? true })
     }
 }
 

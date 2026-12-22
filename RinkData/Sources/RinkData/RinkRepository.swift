@@ -50,7 +50,18 @@ public actor RinkRepository {
             guard rinks.count >= bundled.count / 2 else { throw CityError.server(200) }
             return rinks
         }
-        return loaded?.value ?? bundled
+        guard let rinks = loaded?.value else { return bundled }
+        return Self.applyingPhotos(from: bundled, to: rinks)
+    }
+
+    static func applyingPhotos(from bundled: [Rink], to rinks: [Rink]) -> [Rink] {
+        let known = Dictionary(bundled.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        return rinks.map { rink in
+            guard let match = known[rink.id] else { return rink }
+            var updated = rink
+            updated.photo = match.photo
+            return updated
+        }
     }
 
     public func alerts(force: Bool = false) async throws -> [RinkAlert] {

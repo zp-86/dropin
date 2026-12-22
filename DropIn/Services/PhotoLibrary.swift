@@ -1,5 +1,6 @@
 import Foundation
 import ImageIO
+import MapKit
 import RinkData
 import UIKit
 import UniformTypeIdentifiers
@@ -15,9 +16,11 @@ actor PhotoLibrary {
     func photo(for rink: Rink) async -> UIImage? {
         if let image = memory.object(forKey: rink.id as NSNumber) { return image }
         if let task = running[rink.id] { return await task.value }
-        guard let url = rink.photoURL else { return nil }
-        let file = folder.appending(path: "\(rink.id).jpg")
-        let task = Task.detached(priority: .utility) { await Self.fetch(url, savingTo: file) }
+        let folder = folder
+        let task = Task.detached(priority: .utility) {
+            guard let url = rink.photoURL else { return await StreetPhoto.image(of: rink.coordinate) }
+            return await Self.fetch(url, savingTo: folder.appending(path: "\(rink.id)-\(url.lastPathComponent)"))
+        }
         running[rink.id] = task
         let image = await task.value
         running[rink.id] = nil
@@ -47,5 +50,26 @@ actor PhotoLibrary {
             CGImageDestinationFinalize(output)
         }
         return UIImage(cgImage: small)
+    }
+}
+
+@MainActor
+private enum StreetPhoto {
+    private static let size = CGSize(width: 400, height: 280)
+
+    static func image(of place: Coordinate) async -> UIImage? {
+        let center = CLLocationCoordinate2D(latitude: place.latitude, longitude: place.longitude)
+        if let scene = try? await MKLookAroundSceneRequest(coordinate: center).scene {
+            let options = MKLookAroundSnapshotter.Options()
+            options.size = size
+            if let snapshot = try? await MKLookAroundSnapshotter(scene: scene, options: options).snapshot {
+                return snapshot.image
+            }
+        }
+        let options = MKMapSnapshotter.Options()
+        options.size = size
+        options.region = MKCoordinateRegion(center: center, latitudinalMeters: 180, longitudinalMeters: 260)
+        options.preferredConfiguration = MKImageryMapConfiguration()
+        return try? await MKMapSnapshotter(options: options).start().image
     }
 }

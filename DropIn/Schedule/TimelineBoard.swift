@@ -128,15 +128,14 @@ struct TimelineBoard<Footer: View>: View {
 
     private func gaps(in row: TimelineRow) -> some View {
         let sessions = store.status(of: row.rink).isClosed || isPast ? [] : Array(row.lanes.joined())
+        let gaps = OpenGap.find(in: sessions, from: firstHour * 60)
+            .filter { $0.end - $0.start >= 15 && $0.end > (now ?? 0) }
         return ZStack(alignment: .topLeading) {
-            ForEach(OpenGap.find(in: sessions, from: firstHour * 60)) { gap in
-                let start = gap.start == firstHour * 60 ? 0 : offset(ofMinute: gap.start)
-                GapLine(
-                    next: gap.next,
-                    width: offset(ofMinute: gap.end) - start - 3,
-                    isOver: now.map { gap.end <= $0 } ?? false
-                ) { scroll(to: span(of: gap.next)) }
-                    .offset(x: start)
+            ForEach(gaps) { gap in
+                GapBlock(next: gap.next, width: CGFloat(gap.end - gap.start) / 60 * Metrics.hourWidth - 3) {
+                    scroll(to: span(of: gap.next))
+                }
+                .offset(x: offset(ofMinute: gap.start))
             }
         }
     }
@@ -196,52 +195,45 @@ private struct OffscreenHint: View {
     }
 }
 
-private struct GapLine: View {
+private struct GapBlock: View {
     let next: Session
     let width: CGFloat
-    let isOver: Bool
     let action: () -> Void
     @ScaledMetric(relativeTo: .footnote) private var height: CGFloat = 44
-    @ScaledMetric(relativeTo: .footnote) private var labelRoom: CGFloat = 124
+
+    private static let inset: CGFloat = 8
 
     var body: some View {
-        let width = max(0, width)
-        ZStack(alignment: .leading) {
-            DottedLine()
-                .stroke(Color.white.opacity(isOver ? 0.2 : 0.6), style: StrokeStyle(lineWidth: 2, lineCap: .round, dash: [0.01, 7]))
-                .frame(height: 2)
-                .padding(.horizontal, 8)
-                .accessibilityHidden(true)
-            if !isOver, width >= labelRoom {
-                Button(action: action) {
-                    Text("Next \(ClockTime.label(next.start))")
-                        .font(.footnote.weight(.medium))
-                        .monospacedDigit()
-                        .foregroundStyle(.white)
-                        .fixedSize()
-                        .padding(.horizontal, 8)
-                        .frame(height: height)
-                        .background(Color.black)
-                }
-                .buttonStyle(RowPressStyle())
-                .accessibilityHint("Moves the timeline to this session")
-                .visualEffect { content, proxy in
-                    let x = proxy.frame(in: .scrollView(axis: .horizontal)).minX
-                    let room = max(0, width - proxy.size.width)
-                    return content.offset(x: min(max(0, 12 - x), room))
-                }
+        let width = width
+        let inset = Self.inset
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 1) {
+                Text("Next").font(.footnote.weight(.semibold))
+                Text(ClockTime.label(next.start)).font(.caption).monospacedDigit()
             }
+            .lineLimit(1)
+            .modifier(CappedWidth(limit: max(0, width - inset * 2)))
+            .opacity(width < 56 ? 0 : 1)
+            .visualEffect { content, proxy in
+                let x = proxy.frame(in: .scrollView(axis: .horizontal)).minX
+                let room = max(0, width - inset * 2 - proxy.size.width)
+                return content.offset(x: min(max(0, inset - x), room))
+            }
+            .padding(.horizontal, inset)
+            .frame(width: width, height: height, alignment: .leading)
+            .foregroundStyle(.white)
+            .background(Color.black)
+            .clipShape(.rect(cornerRadius: 12))
+            .overlay {
+                RoundedRectangle(cornerRadius: 12)
+                    .inset(by: 1)
+                    .stroke(.white.opacity(0.7), style: StrokeStyle(lineWidth: 1.5, lineCap: .round, dash: [0.01, 5]))
+            }
+            .contentShape(.rect(cornerRadius: 12))
         }
-        .frame(width: width, height: height, alignment: .leading)
-    }
-}
-
-private nonisolated struct DottedLine: Shape {
-    func path(in rect: CGRect) -> Path {
-        Path { path in
-            path.move(to: CGPoint(x: rect.minX, y: rect.midY))
-            path.addLine(to: CGPoint(x: rect.maxX, y: rect.midY))
-        }
+        .buttonStyle(RowPressStyle())
+        .accessibilityLabel("Next at \(ClockTime.label(next.start))")
+        .accessibilityHint("Moves the timeline to this session")
     }
 }
 
@@ -305,11 +297,12 @@ struct RinkRowHeader: View {
 struct RinkCaption: View {
     @Environment(AppStore.self) private var store
     let rink: Rink
+    var distance: String?
 
     var body: some View {
         let status = store.status(of: rink)
         HStack(spacing: 0) {
-            Text("\(store.driveLabel(to: rink)), \(rink.shortSurface)")
+            Text("\(distance ?? store.driveLabel(to: rink)), \(rink.shortSurface)")
                 .foregroundStyle(Color.muted)
             switch status {
             case .closed: Text(", closed").foregroundStyle(Color.closed)

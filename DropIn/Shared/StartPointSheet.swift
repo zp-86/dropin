@@ -55,6 +55,7 @@ struct StartPointSheet: View {
                 }
             }
             .foregroundStyle(.white)
+            .scrollContentBackground(.hidden)
             .navigationTitle("Start point")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -63,6 +64,7 @@ struct StartPointSheet: View {
                 }
             }
         }
+        .presentationBackground(Color.sheet)
     }
 
     private static let cityPage = URL(

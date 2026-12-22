@@ -50,6 +50,7 @@ struct FilterSheet: View {
                     }
                 }
             }
+            .scrollContentBackground(.hidden)
             .navigationTitle("Filters")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -66,6 +67,7 @@ struct FilterSheet: View {
             }
         }
         .presentationDetents([.medium, .large])
+        .presentationBackground(Color.sheet)
     }
 }
 

@@ -4,36 +4,29 @@ import SwiftUI
 struct RinksView: View {
     @Environment(AppStore.self) private var store
     @State private var query = ""
-    @State private var kind = Kind.all
 
-    private enum Kind: String, CaseIterable {
-        case all = "All rinks"
-        case outdoor = "Outdoor"
-        case indoor = "Indoor"
-        case trail = "Skating trails"
+    private struct Place: Identifiable {
+        let rink: Rink
+        let kilometres: Double
+        var id: Int { rink.id }
+        var label: String { String(format: "%.1f km", kilometres) }
     }
 
-    private var visible: [Rink] {
+    private var visible: [Place] {
         let text = query.trimmingCharacters(in: .whitespaces)
-        return store.sorted(store.rinks.filter { rink in
-            let matchesKind = switch kind {
-            case .all: true
-            case .outdoor: !rink.isIndoor
-            case .indoor: rink.isIndoor
-            case .trail: rink.surfaces.contains(.trail)
-            }
-            return matchesKind && (text.isEmpty
-                || rink.name.localizedStandardContains(text)
-                || rink.address.localizedStandardContains(text))
-        })
+        return store.rinks
+            .filter { text.isEmpty || $0.name.localizedStandardContains(text) || $0.address.localizedStandardContains(text) }
+            .map { Place(rink: $0, kilometres: $0.kilometres(from: store.startPoint.coordinate)) }
+            .sorted { $0.kilometres < $1.kilometres }
     }
 
     var body: some View {
+        let visible = visible
         NavigationStack {
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 0) {
-                    ForEach(visible) { rink in
-                        NavigationLink(value: rink) { RinkRow(rink: rink) }
+                    ForEach(visible) { place in
+                        NavigationLink(value: place.rink) { RinkRow(rink: place.rink, distance: place.label) }
                             .buttonStyle(RowPressStyle())
                     }
                 }
@@ -46,25 +39,8 @@ struct RinksView: View {
             }
             .background(Color.black)
             .navigationTitle("Rinks")
-            .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
-                    Menu {
-                        Picker("Show", selection: $kind) {
-                            ForEach(Kind.allCases, id: \.self) { Text($0.rawValue) }
-                        }
-                    } label: {
-                        Label(kind.rawValue, systemImage: "line.3.horizontal.decrease")
-                    }
-                }
-            }
-            .searchable(text: $query, prompt: "Name or street")
+            .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Name or street")
             .navigationDestination(for: Rink.self) { RinkDetailView(rink: $0) }
-        }
-        .task(id: store.startPoint) {
-            let nearest = store.rinks.sorted {
-                $0.kilometres(from: store.startPoint.coordinate) < $1.kilometres(from: store.startPoint.coordinate)
-            }
-            await store.updateDriveTimes(for: Array(nearest.prefix(20)))
         }
     }
 }
@@ -72,6 +48,7 @@ struct RinksView: View {
 private struct RinkRow: View {
     @Environment(AppStore.self) private var store
     let rink: Rink
+    let distance: String
 
     var body: some View {
         HStack(spacing: 12) {
@@ -86,7 +63,7 @@ private struct RinkRow: View {
                     }
                 }
                 Text(rink.address).font(.subheadline).foregroundStyle(Color.muted).lineLimit(1)
-                RinkCaption(rink: rink)
+                RinkCaption(rink: rink, distance: distance)
             }
             Spacer(minLength: 0)
         }

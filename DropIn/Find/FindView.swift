@@ -301,6 +301,7 @@ private struct MomentSheet: View {
             }
         }
         .presentationDetents([components == .date ? .height(480) : .height(320)])
+        .presentationBackground(Color.sheet)
     }
 }
 
