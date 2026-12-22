@@ -56,4 +56,17 @@ import Testing
         let lanes = LanePacker.pack([session(600, 700), session(540, 660), session(660, 720)])
         #expect(lanes.map(\.count) == [2, 1])
     }
+
+    @Test func findsGapsBeforeTheNextSession() {
+        func session(_ start: Int, _ end: Int, isCancelled: Bool = false) -> Session {
+            Session(rinkID: 1, day: Day(year: 2026, month: 12, day: 22), start: start, end: end,
+                    activity: Activity(cityName: "Shinny"), ages: "", isCancelled: isCancelled)
+        }
+        let gaps = OpenGap.find(in: [session(900, 960), session(540, 660), session(600, 720), session(720, 780),
+                                     session(800, 860, isCancelled: true)], from: 480)
+        #expect(gaps.map(\.start) == [480, 780])
+        #expect(gaps.map(\.end) == [540, 900])
+        #expect(OpenGap.find(in: [session(480, 540)], from: 480).isEmpty)
+        #expect(OpenGap.find(in: [], from: 480).isEmpty)
+    }
 }

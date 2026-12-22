@@ -56,7 +56,7 @@ struct RinkDetailView: View {
             await store.updateDriveTimes(for: [rink])
             contact = await store.contact(for: rink)
         }
-        .sheet(item: $opened) { SessionSheet(session: $0, rink: rink) {} }
+        .sheet(item: $opened) { SessionSheet(session: $0, rink: rink) }
     }
 
     private var heading: some View {

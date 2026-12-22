@@ -84,3 +84,20 @@ public enum LanePacker {
         return lanes
     }
 }
+
+public struct OpenGap: Hashable, Identifiable, Sendable {
+    public let start: Int
+    public let next: Session
+    public var end: Int { next.start }
+    public var id: String { next.id }
+
+    public static func find(in sessions: [Session], from opening: Int) -> [OpenGap] {
+        var gaps: [OpenGap] = []
+        var cursor = opening
+        for session in sessions.filter({ !$0.isCancelled }).sorted(by: { ($0.start, $0.end) < ($1.start, $1.end) }) {
+            if session.start > cursor { gaps.append(OpenGap(start: cursor, next: session)) }
+            cursor = max(cursor, session.end)
+        }
+        return gaps
+    }
+}

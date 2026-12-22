@@ -138,25 +138,3 @@ private struct DayButton: View {
         .accessibilityAddTraits(isSelected ? .isSelected : [])
     }
 }
-
-struct MessageView: View {
-    let title: String
-    let detail: String
-    var actionTitle: String?
-    var action: () -> Void = {}
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text(title).font(.headline)
-            Text(detail).font(.subheadline).foregroundStyle(Color.muted)
-            if let actionTitle {
-                Button(actionTitle, action: action)
-                    .buttonStyle(PillStyle())
-                    .padding(.top, 8)
-            }
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.horizontal, Metrics.margin)
-        .padding(.vertical, 12)
-    }
-}

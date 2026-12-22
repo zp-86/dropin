@@ -24,6 +24,8 @@ struct TimelineBoard<Footer: View>: View {
     let openRink: (Rink) -> Void
     @ViewBuilder let footer: Footer
 
+    @Environment(AppStore.self) private var store
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var position = ScrollPosition(edge: .leading)
     @State private var width: CGFloat = 0
 
@@ -82,8 +84,17 @@ struct TimelineBoard<Footer: View>: View {
                                 content.offset(x: -proxy.frame(in: .scrollView(axis: .horizontal)).minX)
                             }
                     }
-                    ForEach(row.lanes.indices, id: \.self) { index in
-                        lane(row.lanes[index], rink: row.rink)
+                    VStack(alignment: .leading, spacing: 10) {
+                        ForEach(row.lanes.indices, id: \.self) { index in
+                            lane(row.lanes[index], rink: row.rink)
+                        }
+                    }
+                    .background(alignment: .topLeading) { gaps(in: row) }
+                    .overlay(alignment: .topLeading) {
+                        OffscreenHint(spans: spans(of: row), width: width, pan: pan) { scroll(to: $0) }
+                            .visualEffect { content, proxy in
+                                content.offset(x: -proxy.frame(in: .scrollView(axis: .horizontal)).minX)
+                            }
                     }
                 }
             }
@@ -115,13 +126,122 @@ struct TimelineBoard<Footer: View>: View {
         }
     }
 
-    @Environment(AppStore.self) private var store
+    private func gaps(in row: TimelineRow) -> some View {
+        let sessions = store.status(of: row.rink).isClosed || isPast ? [] : Array(row.lanes.joined())
+        return ZStack(alignment: .topLeading) {
+            ForEach(OpenGap.find(in: sessions, from: firstHour * 60)) { gap in
+                let start = gap.start == firstHour * 60 ? 0 : offset(ofMinute: gap.start)
+                GapLine(
+                    next: gap.next,
+                    width: offset(ofMinute: gap.end) - start - 3,
+                    isOver: now.map { gap.end <= $0 } ?? false
+                ) { scroll(to: span(of: gap.next)) }
+                    .offset(x: start)
+            }
+        }
+    }
+
+    private func span(of session: Session) -> SessionSpan {
+        SessionSpan(label: session.timeLabel, start: offset(ofMinute: session.start), end: offset(ofMinute: session.end))
+    }
+
+    private func spans(of row: TimelineRow) -> [SessionSpan] {
+        row.lanes.joined().map(span)
+    }
+
+    private func scroll(to span: SessionSpan) {
+        let target = (span.start + span.end - width) / 2
+        withAnimation(reduceMotion ? nil : .smooth) {
+            position.scrollTo(x: min(max(0, target), max(0, contentWidth - width)))
+        }
+    }
 
     private func positionOnce() {
         guard width > 0, !rows.isEmpty, !pan.hasPositioned else { return }
         pan.hasPositioned = true
         let start = now.map { $0 - 75 } ?? 16 * 60
         position.scrollTo(x: min(max(0, offset(ofMinute: start)), max(0, contentWidth - width)))
+    }
+}
+
+private struct SessionSpan {
+    let label: String
+    let start: CGFloat
+    let end: CGFloat
+}
+
+private struct OffscreenHint: View {
+    let spans: [SessionSpan]
+    let width: CGFloat
+    let pan: TimelinePan
+    let action: (SessionSpan) -> Void
+    @ScaledMetric(relativeTo: .footnote) private var height: CGFloat = 44
+
+    var body: some View {
+        if let last = spans.max(by: { $0.end < $1.end }), last.end <= pan.x + Metrics.margin, width > 0 {
+            Button { action(last) } label: {
+                HStack(spacing: 6) {
+                    Image(systemName: "chevron.left").imageScale(.small)
+                    Text("Last \(last.label)").monospacedDigit()
+                }
+                .font(.footnote.weight(.medium))
+                .foregroundStyle(Color.muted)
+                .frame(height: height)
+                .padding(.horizontal, Metrics.margin)
+                .background(Color.black)
+            }
+            .buttonStyle(RowPressStyle())
+            .accessibilityHint("Moves the timeline to this session")
+        }
+    }
+}
+
+private struct GapLine: View {
+    let next: Session
+    let width: CGFloat
+    let isOver: Bool
+    let action: () -> Void
+    @ScaledMetric(relativeTo: .footnote) private var height: CGFloat = 44
+    @ScaledMetric(relativeTo: .footnote) private var labelRoom: CGFloat = 124
+
+    var body: some View {
+        let width = max(0, width)
+        ZStack(alignment: .leading) {
+            DottedLine()
+                .stroke(Color.white.opacity(isOver ? 0.2 : 0.6), style: StrokeStyle(lineWidth: 2, lineCap: .round, dash: [0.01, 7]))
+                .frame(height: 2)
+                .padding(.horizontal, 8)
+                .accessibilityHidden(true)
+            if !isOver, width >= labelRoom {
+                Button(action: action) {
+                    Text("Next \(ClockTime.label(next.start))")
+                        .font(.footnote.weight(.medium))
+                        .monospacedDigit()
+                        .foregroundStyle(.white)
+                        .fixedSize()
+                        .padding(.horizontal, 8)
+                        .frame(height: height)
+                        .background(Color.black)
+                }
+                .buttonStyle(RowPressStyle())
+                .accessibilityHint("Moves the timeline to this session")
+                .visualEffect { content, proxy in
+                    let x = proxy.frame(in: .scrollView(axis: .horizontal)).minX
+                    let room = max(0, width - proxy.size.width)
+                    return content.offset(x: min(max(0, 12 - x), room))
+                }
+            }
+        }
+        .frame(width: width, height: height, alignment: .leading)
+    }
+}
+
+private nonisolated struct DottedLine: Shape {
+    func path(in rect: CGRect) -> Path {
+        Path { path in
+            path.move(to: CGPoint(x: rect.minX, y: rect.midY))
+            path.addLine(to: CGPoint(x: rect.maxX, y: rect.midY))
+        }
     }
 }
 

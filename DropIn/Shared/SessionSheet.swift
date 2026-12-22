@@ -7,7 +7,7 @@ struct SessionSheet: View {
     @Environment(\.dismiss) private var dismiss
     let session: Session
     let rink: Rink
-    let openRink: () -> Void
+    var openRink: (() -> Void)?
 
     private var leaveBy: String? {
         guard let drive = store.driveMinutes[rink.id] else { return nil }
@@ -49,13 +49,15 @@ struct SessionSheet: View {
                         Text("Directions").frame(maxWidth: .infinity)
                     }
                     .buttonStyle(PillStyle(isSelected: true))
-                    Button {
-                        dismiss()
-                        openRink()
-                    } label: {
-                        Text("Rink schedule").frame(maxWidth: .infinity)
+                    if let openRink {
+                        Button {
+                            dismiss()
+                            openRink()
+                        } label: {
+                            Text("Rink schedule").frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(PillStyle())
                     }
-                    .buttonStyle(PillStyle())
                 }
             }
             .padding(Metrics.margin)
@@ -63,6 +65,7 @@ struct SessionSheet: View {
         }
         .presentationDetents([.medium, .large])
         .presentationDragIndicator(.visible)
+        .presentationBackground(Color.sheet)
     }
 
     private func row(_ label: String, _ value: String) -> some View {

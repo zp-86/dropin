@@ -3,6 +3,7 @@ import SwiftUI
 
 extension Color {
     static let card = Color(red: 0.110, green: 0.110, blue: 0.118)
+    static let sheet = Color(red: 0.067, green: 0.067, blue: 0.075)
     static let muted = Color(red: 0.631, green: 0.631, blue: 0.651)
     static let faded = Color(red: 0.557, green: 0.557, blue: 0.576)
     static let past = Color(red: 0.086, green: 0.086, blue: 0.094)
