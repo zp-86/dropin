@@ -70,7 +70,7 @@ struct TimelineBoard<Footer: View>: View {
         VStack(alignment: .leading, spacing: 26) {
             ForEach(rows) { row in
                 VStack(alignment: .leading, spacing: 10) {
-                    RinkRowHeader(rink: row.rink) { openRink(row.rink) }
+                    RinkRowHeader(rink: row.rink, sessions: Array(row.lanes.joined())) { openRink(row.rink) }
                         .frame(width: max(0, width), alignment: .leading)
                         .background(Color.black)
                         .visualEffect { content, proxy in
@@ -185,6 +185,7 @@ private struct OffscreenHint: View {
                 }
                 .font(.footnote.weight(.medium))
                 .foregroundStyle(Color.muted)
+                .fixedSize()
                 .frame(height: height)
                 .padding(.horizontal, Metrics.margin)
                 .background(Color.black)
@@ -266,6 +267,7 @@ private struct TimeRuler: View {
 struct RinkRowHeader: View {
     @Environment(AppStore.self) private var store
     let rink: Rink
+    let sessions: [Session]
     let action: () -> Void
 
     var body: some View {
@@ -283,7 +285,7 @@ struct RinkRowHeader: View {
                                 .accessibilityLabel("Favourite")
                         }
                     }
-                    RinkCaption(rink: rink)
+                    RinkCaption(rink: rink, sessions: sessions)
                 }
                 Spacer(minLength: 0)
             }
@@ -297,22 +299,23 @@ struct RinkRowHeader: View {
 struct RinkCaption: View {
     @Environment(AppStore.self) private var store
     let rink: Rink
+    var sessions: [Session] = []
     var distance: String?
 
     var body: some View {
-        let status = store.status(of: rink)
-        HStack(spacing: 0) {
-            Text("\(distance ?? store.driveLabel(to: rink)), \(rink.shortSurface)")
-                .foregroundStyle(Color.muted)
-            switch status {
-            case .closed: Text(", closed").foregroundStyle(Color.closed)
-            case .partlyClosed: Text(", partly closed").foregroundStyle(Color.closed)
-            case .notice: Text(", notice").foregroundStyle(Color.white)
-            case .open: EmptyView()
-            }
+        Text("\(distance ?? store.driveLabel(to: rink)), \(rink.shortSurface(for: sessions))\(status)")
+            .foregroundStyle(Color.muted)
+            .font(.subheadline)
+            .lineLimit(1)
+    }
+
+    private var status: Text {
+        switch store.status(of: rink) {
+        case .closed: Text(", closed").foregroundStyle(Color.closed)
+        case .partlyClosed: Text(", partly closed").foregroundStyle(Color.closed)
+        case .notice: Text(", notice").foregroundStyle(Color.white)
+        case .open: Text(verbatim: "")
         }
-        .font(.subheadline)
-        .lineLimit(1)
     }
 }
 

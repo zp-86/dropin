@@ -73,11 +73,16 @@ extension Rink {
         return rink.isEmpty ? "Skating trail" : rink + ", skating trail"
     }
 
-    var shortSurface: String {
+    func shortSurface(for sessions: [Session] = []) -> String {
         if isIndoor { return "indoor" }
-        if surfaces.contains(.outdoorBoards) { return "with boards" }
-        if surfaces.contains(.outdoorOpen) { return "no boards" }
-        return surfaces.contains(.trail) ? "trail" : "outdoor"
+        let used = Set(sessions.compactMap(\.surface))
+        let ice = used.isEmpty ? Set(surfaces) : used
+        switch (ice.contains(.outdoorBoards), ice.contains(.outdoorOpen)) {
+        case (true, true): return "with and without boards"
+        case (true, false): return "with boards"
+        case (false, true): return "no boards"
+        case (false, false): return ice.contains(.trail) ? "trail" : "outdoor"
+        }
     }
 }
 

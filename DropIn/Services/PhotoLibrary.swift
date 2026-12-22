@@ -55,7 +55,7 @@ actor PhotoLibrary {
 
 @MainActor
 private enum StreetPhoto {
-    private static let size = CGSize(width: 400, height: 280)
+    private static let size = CGSize(width: 440, height: 380)
 
     static func image(of place: Coordinate) async -> UIImage? {
         let center = CLLocationCoordinate2D(latitude: place.latitude, longitude: place.longitude)
@@ -68,7 +68,7 @@ private enum StreetPhoto {
         }
         let options = MKMapSnapshotter.Options()
         options.size = size
-        options.region = MKCoordinateRegion(center: center, latitudinalMeters: 180, longitudinalMeters: 260)
+        options.region = MKCoordinateRegion(center: center, latitudinalMeters: 190, longitudinalMeters: 220)
         options.preferredConfiguration = MKImageryMapConfiguration()
         return try? await MKMapSnapshotter(options: options).start().image
     }

@@ -35,6 +35,7 @@ struct StartPointSheet: View {
 
                 Section {
                     TextField("Address or place", text: $query)
+                        .accessibilityLabel("Address or place")
                         .textContentType(.fullStreetAddress)
                         .submitLabel(.search)
                         .onSubmit { Task { await search() } }
