@@ -1,0 +1,2303 @@
+[
+ {
+  "id": 523,
+  "name": "Agincourt Recreation Centre",
+  "address": "31 Glen Watford Dr",
+  "latitude": 43.788414,
+  "longitude": -79.276293,
+  "isIndoor": true,
+  "amenities": [
+   "Change Room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Adapted Leisure Skate with Family",
+   "Figure Skating",
+   "Shinny: Adult (Women)",
+   "Shinny: Child"
+  ],
+  "photo": null,
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 2155,
+  "name": "Albert Campbell Square",
+  "address": "150 Borough Dr",
+  "latitude": 43.772811,
+  "longitude": -79.257241,
+  "isIndoor": false,
+  "amenities": [
+   "Change Room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Ice Breakdancing"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/2155/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 800,
+  "name": "Albion Arena",
+  "address": "1501 Albion Rd",
+  "latitude": 43.739651,
+  "longitude": -79.582815,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child with Caregiver"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/800/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Alexandra Park",
+  "address": "275 Bathurst St",
+  "latitude": 43.6511,
+  "longitude": -79.405042,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/31/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 480,
+  "name": "Amesbury Sports Complex",
+  "address": "155 Culford Rd",
+  "latitude": 43.705951,
+  "longitude": -79.48716,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/480/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 582,
+  "name": "Angela James Arena",
+  "address": "165 Grenoble Dr",
+  "latitude": 43.713206,
+  "longitude": -79.327599,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/582/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 512,
+  "name": "Baycrest Arena",
+  "address": "160 Neptune Dr",
+  "latitude": 43.728911,
+  "longitude": -79.443129,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/512/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 515,
+  "name": "Bayview Arena",
+  "address": "3230 Bayview Ave",
+  "latitude": 43.787938,
+  "longitude": -79.393726,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Pride Skate)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/515/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Broadlands Community Centre",
+  "address": "19 Castlegrove Blvd",
+  "latitude": 43.745671,
+  "longitude": -79.322758,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child (unsupervised)",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny: Adult (unsupervised)",
+   "Figure Skating"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/7/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 813,
+  "name": "Buttonwood Park",
+  "address": "30 Mulham Pl",
+  "latitude": 43.681967,
+  "longitude": -79.518986,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/813/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 1053,
+  "name": "Campbell Avenue Park",
+  "address": "225 Campbell Ave",
+  "latitude": 43.662985,
+  "longitude": -79.448438,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Early Years with Caregiver",
+   "Shinny: Child",
+   "Shinny: Child (Girls)",
+   "Shinny: Youth",
+   "Shinny: Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/1053/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 629,
+  "name": "Cedarvale Park",
+  "address": "443 Arlington Ave",
+  "latitude": 43.691283,
+  "longitude": -79.432609,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Youth (Girls)",
+   "Shinny: Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/629/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 798,
+  "name": "Centennial Park - Etobicoke",
+  "address": "256 Centennial Park Drive",
+  "latitude": 43.656576,
+  "longitude": -79.5888,
+  "isIndoor": false,
+  "amenities": [
+   "Change Room",
+   "Skate Trail",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": null,
+  "surfaces": [
+   "trail"
+  ]
+ },
+ {
+  "id": 913,
+  "name": "Centennial Park Arena - Etobicoke",
+  "address": "156 Centennial Park Rd",
+  "latitude": 43.65592,
+  "longitude": -79.585917,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/913/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 537,
+  "name": "Centennial Recreation Centre - Scarborough",
+  "address": "1967 Ellesmere Rd",
+  "latitude": 43.775532,
+  "longitude": -79.235108,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Leisure Skate: Early Years with Caregiver",
+   "Leisure Skate: Early Years with Caregiver (Unsupervised)",
+   "Leisure Skate: Child with Caregiver",
+   "Leisure Skate: Youth",
+   "Leisure Skate: Adult",
+   "Leisure Skate: Adult (Unsupervised)",
+   "Leisure Skate: Older Adult (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/537/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 824,
+  "name": "Central Arena",
+  "address": "50 Montgomery Rd",
+  "latitude": 43.648455,
+  "longitude": -79.520052,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/824/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 476,
+  "name": "Chris Tonks Arena",
+  "address": "95 Black Creek Dr",
+  "latitude": 43.68702,
+  "longitude": -79.48157,
+  "isIndoor": true,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child with Caregiver"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/476/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 196,
+  "name": "Christie Pits",
+  "address": "750 Bloor St W",
+  "latitude": 43.663462,
+  "longitude": -79.419974,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Pride Skate)",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny (Unsupervised)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Child (Girls)",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/196/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 223,
+  "name": "College Park",
+  "address": "420 Yonge St",
+  "latitude": 43.659914,
+  "longitude": -79.383825,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skating Trail"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/223/rink.jpg",
+  "surfaces": [
+   "trail"
+  ]
+ },
+ {
+  "id": 466,
+  "name": "Colonel Samuel Smith Park",
+  "address": "3145 Lake Shore Blvd W",
+  "latitude": 43.592859,
+  "longitude": -79.515208,
+  "isIndoor": false,
+  "amenities": [
+   "Washroom",
+   "Skating Trail"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Pride Skate)",
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/466/rink.jpg",
+  "surfaces": [
+   "trail"
+  ]
+ },
+ {
+  "id": 558,
+  "name": "Commander Recreation Centre",
+  "address": "140 Commander Blvd",
+  "latitude": 43.795039,
+  "longitude": -79.267814,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Adapted Leisure Skate with Family",
+   "Leisure Skate: Older Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/558/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 499,
+  "name": "Cummer Park Community Centre",
+  "address": "6000 Leslie St",
+  "latitude": 43.800104,
+  "longitude": -79.371262,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/499/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 327,
+  "name": "Dieppe Park",
+  "address": "455 Cosburn Ave",
+  "latitude": 43.691988,
+  "longitude": -79.335491,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skating Trail"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)",
+   "Shinny: Older Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/327/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "trail"
+  ]
+ },
+ {
+  "id": 548,
+  "name": "Don Mills Civitan Arena",
+  "address": "1030 Don Mills Rd",
+  "latitude": 43.733023,
+  "longitude": -79.343745,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Older Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/548/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 712,
+  "name": "Don Montgomery Community Centre",
+  "address": "2467 Eglinton Ave E",
+  "latitude": 43.732663,
+  "longitude": -79.261665,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Figure Skating",
+   "Leisure Skate",
+   "Leisure Skate: Child with Caregiver",
+   "Leisure Skate: Child with Caregiver (Unsupervised)",
+   "Leisure Skate: Older Adult (Unsupervised)",
+   "Shinny: Child (Unsupervised)",
+   "Shinny: Youth",
+   "Shinny: Adult (Unsupervised)",
+   "Shinny: Older Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/712/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 568,
+  "name": "Downsview Arena",
+  "address": "1633 Wilson Ave",
+  "latitude": 43.719835,
+  "longitude": -79.512771,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/568/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 87,
+  "name": "Dufferin Grove",
+  "address": "875 Dufferin St",
+  "latitude": 43.657042,
+  "longitude": -79.433601,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Figure Skating",
+   "Leisure Skate",
+   "Shinny",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/87/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 330,
+  "name": "East York Memorial Arena",
+  "address": "888 Cosburn Ave",
+  "latitude": 43.697431,
+  "longitude": -79.315293,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Older Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/330/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 2597,
+  "name": "Ethennonnhawahstihnen Park",
+  "address": "80 McMahon Dr E",
+  "latitude": 43.767405,
+  "longitude": -79.372401,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skate trail"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/2597/rink.jpg",
+  "surfaces": [
+   "trail"
+  ]
+ },
+ {
+  "id": 303,
+  "name": "Fenside Arena",
+  "address": "30 Slidell Cres",
+  "latitude": 43.763836,
+  "longitude": -79.326824,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": null,
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 3782,
+  "name": "Ford Performance Centre",
+  "address": "400 Kipling Ave",
+  "latitude": 43.602821,
+  "longitude": -79.519924,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom",
+   "Change Room"
+  ],
+  "advertised": [],
+  "photo": null,
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 3488,
+  "name": "George Bell Arena",
+  "address": "215 Ryding Ave",
+  "latitude": 43.668518,
+  "longitude": -79.477144,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/3488/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 514,
+  "name": "Giovanni Caboto",
+  "address": "1367 St Clair Ave W",
+  "latitude": 43.675653,
+  "longitude": -79.451657,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/514/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 638,
+  "name": "Glen Long Community Centre",
+  "address": "35 Glen Long Ave",
+  "latitude": 43.708626,
+  "longitude": -79.455802,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child (Unsupervised)",
+   "Shinny: Youth",
+   "Shinny: Youth (Unsupervised)",
+   "Shinny: Adult",
+   "Shinny: Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/638/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 642,
+  "name": "Gord and Irene Risk Community Centre",
+  "address": "2650 Finch Ave W",
+  "latitude": 43.747437,
+  "longitude": -79.566545,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Adult",
+   "Shinny: Early Years with Caregiver"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/642/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 643,
+  "name": "Goulding Community Centre",
+  "address": "45 Goulding Ave",
+  "latitude": 43.790912,
+  "longitude": -79.422143,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Figure Skating",
+   "Leisure Skate",
+   "Leisure Skate: Youth"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/643/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 647,
+  "name": "Grandravine Community Recreation Centre",
+  "address": "23 Grandravine Dr",
+  "latitude": 43.751753,
+  "longitude": -79.489716,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Older Adult",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth"
+  ],
+  "photo": null,
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 70,
+  "name": "Greenwood Park",
+  "address": "150 Greenwood Ave",
+  "latitude": 43.66948,
+  "longitude": -79.329218,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skating Trail"
+  ],
+  "advertised": [
+   "Figure Skating",
+   "Leisure Skate",
+   "Leisure Skate (Pride Skate)",
+   "Shinny",
+   "Shinny: Child",
+   "Shinny: Child (Girls)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Youth (Girls)",
+   "Shinny (Women)",
+   "Shinny: Adult",
+   "Shinny: Older Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/70/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "trail"
+  ]
+ },
+ {
+  "id": 652,
+  "name": "Habitant Arena",
+  "address": "3383 Weston Rd",
+  "latitude": 43.747019,
+  "longitude": -79.540243,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/652/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 483,
+  "name": "Herbert H. Carnegie Centennial Centre",
+  "address": "580 Finch Ave W",
+  "latitude": 43.773357,
+  "longitude": -79.450052,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/483/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 633,
+  "name": "Heron Park Community Recreation Centre",
+  "address": "292 Manse Rd",
+  "latitude": 43.768856,
+  "longitude": -79.176938,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Early Years with Caregiver (Unsupervised)",
+   "Leisure Skate: Adult (Unsupervised)",
+   "Leisure Skate: Older Adult (Unsupervised)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult (Unsupervised)",
+   "Shinny: Older Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/633/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 77,
+  "name": "High Park",
+  "address": "1873 Bloor St W",
+  "latitude": 43.65357,
+  "longitude": -79.464087,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/77/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 1220,
+  "name": "Hodgson Leisure School Grounds",
+  "address": "276 Davisville Ave",
+  "latitude": 43.700978,
+  "longitude": -79.385376,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/1220/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 1012,
+  "name": "Humber Valley Rink",
+  "address": "50 Anglesey Blvd",
+  "latitude": 43.664191,
+  "longitude": -79.524922,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Figure Skating",
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Ringette",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny: Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/1012/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 664,
+  "name": "Irving W Chapley Community Centre",
+  "address": "205 Wilmington Ave",
+  "latitude": 43.761351,
+  "longitude": -79.45575,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Leisure Skate: Adult (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny: Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/664/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 155,
+  "name": "Jimmie Simpson Park",
+  "address": "870 Queen St E",
+  "latitude": 43.660444,
+  "longitude": -79.34533,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": null,
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 667,
+  "name": "John Booth Memorial Arena",
+  "address": "230 Gosford Blvd",
+  "latitude": 43.7697,
+  "longitude": -79.524189,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Early Years with Caregiver"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/667/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 2715,
+  "name": "Joseph Bannon Park",
+  "address": "65 Mary Chapman Blvd",
+  "latitude": 43.732362,
+  "longitude": -79.534949,
+  "isIndoor": false,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/2715/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 107,
+  "name": "Kew Gardens",
+  "address": "2075 Queen St E",
+  "latitude": 43.66999,
+  "longitude": -79.299293,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child (Girls)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Youth (Girls)",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/107/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 479,
+  "name": "Lambton Arena",
+  "address": "4100 Dundas St W",
+  "latitude": 43.663438,
+  "longitude": -79.505365,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/479/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 847,
+  "name": "Lambton-Kingsway Rink",
+  "address": "37 Marquis Ave",
+  "latitude": 43.657916,
+  "longitude": -79.508589,
+  "isIndoor": false,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/847/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 3489,
+  "name": "Larry Grossman Forest Hill Memorial Arena",
+  "address": "340 Chaplin Cres",
+  "latitude": 43.704276,
+  "longitude": -79.420305,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/3489/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 789,
+  "name": "Leaside Memorial Community Gardens Arena",
+  "address": "1073 Millwood Rd",
+  "latitude": 43.701775,
+  "longitude": -79.360968,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/789/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 678,
+  "name": "Ledbury Park",
+  "address": "160 Ledbury St",
+  "latitude": 43.727922,
+  "longitude": -79.424452,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/678/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 803,
+  "name": "Long Branch Arena",
+  "address": "75 Arcadian Cir",
+  "latitude": 43.591779,
+  "longitude": -79.527833,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": null,
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 702,
+  "name": "Malvern Recreation Centre",
+  "address": "30 Sewells Rd",
+  "latitude": 43.808568,
+  "longitude": -79.216386,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Early Years with Caregiver (Unsupervised)",
+   "Leisure Skate: Child with Caregiver (Unsupervised)",
+   "Leisure Skate: Adult (Unsupervised)",
+   "Leisure Skate: Older Adult (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child (Girls)",
+   "Shinny: Youth",
+   "Shinny: Youth (Girls)",
+   "Shinny: Older Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/702/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 3490,
+  "name": "McCormick Arena",
+  "address": "179 Brock Ave",
+  "latitude": 43.647018,
+  "longitude": -79.433737,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/3490/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 1500,
+  "name": "McCowan District Park",
+  "address": "150 Mccowan Rd",
+  "latitude": 43.733195,
+  "longitude": -79.236554,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skating Trail"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny (Unsupervised)",
+   "Shinny: Early Years with Caregiver",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Youth (Girls)",
+   "Shinny: Adult",
+   "Shinny: Adult (Unsupervised)",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/1500/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "trail"
+  ]
+ },
+ {
+  "id": 506,
+  "name": "McGregor Park Community Centre",
+  "address": "2231 Lawrence Ave E",
+  "latitude": 43.747629,
+  "longitude": -79.280149,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Early Years with Caregiver (Unsupervised)",
+   "Leisure Skate: Child with Caregiver (Unsupervised)",
+   "Leisure Skate: Older Adult (Unsupervised)",
+   "Shinny: Early Years with Caregiver",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver (Unsupervised)",
+   "Shinny: Youth",
+   "Shinny (Women)",
+   "Shinny: Older Adult (Unsupervised)",
+   "Shinny: Older Adult (Women) (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/506/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 956,
+  "name": "Mel Lastman Square",
+  "address": "5100 Yonge St",
+  "latitude": 43.767268,
+  "longitude": -79.414889,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/956/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 802,
+  "name": "Mimico Arena",
+  "address": "31 Drummond St",
+  "latitude": 43.612393,
+  "longitude": -79.498829,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/802/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 693,
+  "name": "Mitchell Field Community Centre",
+  "address": "89 Church Ave",
+  "latitude": 43.774644,
+  "longitude": -79.408537,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Older Adult",
+   "Shinny: Child",
+   "Shinny: Youth"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/693/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 145,
+  "name": "Monarch Park",
+  "address": "115 Felstead Ave",
+  "latitude": 43.67881,
+  "longitude": -79.326098,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child (Girls)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": null,
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 3491,
+  "name": "Moss Park Arena",
+  "address": "140 Sherbourne St",
+  "latitude": 43.655012,
+  "longitude": -79.371275,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom",
+   "Change room"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/3491/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 1089,
+  "name": "Nathan Phillips Square",
+  "address": "100 Queen St W",
+  "latitude": 43.652236,
+  "longitude": -79.383405,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skate Rentals"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/1089/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 3492,
+  "name": "North Toronto Memorial Arena",
+  "address": "174 Orchard View Blvd",
+  "latitude": 43.707401,
+  "longitude": -79.405527,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/3492/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 189,
+  "name": "North Toronto Memorial Community Recreation Centre/Eglinton Park",
+  "address": "200 Eglinton Ave W",
+  "latitude": 43.706106,
+  "longitude": -79.404623,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child",
+   "Shinny: Child (Girls)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Youth (Girls)",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/189/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 714,
+  "name": "Oriole Community Centre",
+  "address": "2975 Don Mills Rd W",
+  "latitude": 43.78181,
+  "longitude": -79.351281,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child",
+   "Shinny: Youth",
+   "Shinny: Adult"
+  ],
+  "photo": null,
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 251,
+  "name": "Otter Creek Centre",
+  "address": "140 Cheritan Ave",
+  "latitude": 43.721407,
+  "longitude": -79.409747,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child",
+   "Shinny: Child (Girls)",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/251/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 858,
+  "name": "Park Lawn Bubble Rink",
+  "address": "340 Park Lawn Rd",
+  "latitude": 43.638584,
+  "longitude": -79.495672,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/858/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 477,
+  "name": "Phil White Arena",
+  "address": "443 Arlington Ave",
+  "latitude": 43.691283,
+  "longitude": -79.432609,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/477/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 801,
+  "name": "Pine Point Arena",
+  "address": "15 Grierson Rd",
+  "latitude": 43.712827,
+  "longitude": -79.542782,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Early Years with Caregiver",
+   "Shinny: Child with Caregiver"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/801/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 732,
+  "name": "Pleasantview Community Centre",
+  "address": "545 Van Horne Ave",
+  "latitude": 43.787003,
+  "longitude": -79.336705,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/732/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 924,
+  "name": "Prince of Wales Rink",
+  "address": "1 Third St",
+  "latitude": 43.598919,
+  "longitude": -79.499122,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Ringette",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult (Unsupervised)",
+   "Shinny (Women)",
+   "Speed Skating: Long Blade"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/924/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 861,
+  "name": "Queensway Rink",
+  "address": "8 Avon Park Dr",
+  "latitude": 43.626576,
+  "longitude": -79.505604,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skate Trail"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny: Adult (Unsupervised)",
+   "Shinny (Women)",
+   "Shinny (Women) (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/861/rink.jpg",
+  "surfaces": [
+   "outdoorOpen",
+   "trail"
+  ]
+ },
+ {
+  "id": 167,
+  "name": "Ramsden Park",
+  "address": "1020 Yonge St",
+  "latitude": 43.676526,
+  "longitude": -79.389799,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Figure Skating",
+   "Leisure Skate",
+   "Shinny",
+   "Shinny (Women)",
+   "Shinny: Adult",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/167/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 419,
+  "name": "Regent Park Athletic Grounds",
+  "address": "480 Shuter St",
+  "latitude": 43.65857,
+  "longitude": -79.359431,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny: Child",
+   "Shinny: Youth",
+   "Shinny: Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/419/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 181,
+  "name": "Rennie Park",
+  "address": "1 Rennie Ter",
+  "latitude": 43.645073,
+  "longitude": -79.474641,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skating Trail"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/181/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen",
+   "trail"
+  ]
+ },
+ {
+  "id": 355,
+  "name": "Rivercrest Rink",
+  "address": "30 Harefield Dr",
+  "latitude": 43.729716,
+  "longitude": -79.569518,
+  "isIndoor": false,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)",
+   "Shinny (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/355/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 343,
+  "name": "Riverdale Park East",
+  "address": "550 Broadview Ave",
+  "latitude": 43.670821,
+  "longitude": -79.354585,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom",
+   "Skate Trail"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny",
+   "Shinny: Child",
+   "Shinny: Child (Girls)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Youth (Girls)",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/343/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "trail"
+  ]
+ },
+ {
+  "id": 744,
+  "name": "Roding Community Centre",
+  "address": "600 Roding St",
+  "latitude": 43.729092,
+  "longitude": -79.492501,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child",
+   "Shinny: Youth"
+  ],
+  "photo": null,
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 210,
+  "name": "Rosedale Park",
+  "address": "20 Scholfield Ave",
+  "latitude": 43.683047,
+  "longitude": -79.379473,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny (Unsupervised)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/210/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 878,
+  "name": "Royalcrest Rink",
+  "address": "50 Cabernet Cir",
+  "latitude": 43.752704,
+  "longitude": -79.604747,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)",
+   "Shinny (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/878/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 3493,
+  "name": "Scarborough Arena Gardens",
+  "address": "75 Birchmount Rd",
+  "latitude": 43.694811,
+  "longitude": -79.262009,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Adapted Leisure Skate with Family",
+   "Leisure Skate: Early Years with Caregiver (Unsupervised)",
+   "Leisure Skate: Adult (Unsupervised)",
+   "Leisure Skate: Older Adult (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Adult (Unsupervised)",
+   "Shinny: Youth",
+   "Shinny: Older Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/3493/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 743,
+  "name": "Scarborough Village Recreation Centre",
+  "address": "3600 Kingston Rd",
+  "latitude": 43.739991,
+  "longitude": -79.216758,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate: Early Years with Caregiver (Unsupervised)",
+   "Leisure Skate: Older Adult (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny: Older Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/743/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 1860,
+  "name": "Sherbourne Common",
+  "address": "5 Lower Sherbourne St",
+  "latitude": 43.645864,
+  "longitude": -79.365527,
+  "isIndoor": false,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/1860/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 2065,
+  "name": "Sir Adam Beck Rink",
+  "address": "55 Eltham Dr",
+  "latitude": 43.602998,
+  "longitude": -79.548151,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Child with Caregiver (Unsupervised)",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny: Adult (Unsupervised)",
+   "Speed Skating: Long Blade"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/2065/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 870,
+  "name": "Summerlea Rink",
+  "address": "2 Arcot Blvd",
+  "latitude": 43.727133,
+  "longitude": -79.551907,
+  "isIndoor": false,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/870/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 871,
+  "name": "Sunnydale Acres Rink",
+  "address": "50 Amoro Dr",
+  "latitude": 43.724973,
+  "longitude": -79.578025,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Leisure Skate: Early Years with Caregiver",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/871/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 3494,
+  "name": "Ted Reeve Community Arena",
+  "address": "175 Main St",
+  "latitude": 43.685241,
+  "longitude": -79.299352,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/3494/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 240,
+  "name": "Toronto Metropolitan University Square",
+  "address": "50 Gould St",
+  "latitude": 43.658774,
+  "longitude": -79.379262,
+  "isIndoor": false,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/240/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 241,
+  "name": "Trinity Bellwoods Park",
+  "address": "790 Queen St W",
+  "latitude": 43.645468,
+  "longitude": -79.413884,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny (Unsupervised)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": null,
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 812,
+  "name": "Valleyfield Park",
+  "address": "35 The Westway",
+  "latitude": 43.695196,
+  "longitude": -79.53428,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)",
+   "Shinny (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/812/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 770,
+  "name": "Van Horne Park",
+  "address": "561 Van Horne Ave",
+  "latitude": 43.787271,
+  "longitude": -79.337537,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/770/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 771,
+  "name": "Victoria Village Arena",
+  "address": "190 Bermondsey Rd",
+  "latitude": 43.72309,
+  "longitude": -79.31579,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/771/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 260,
+  "name": "Wallace Emerson Park",
+  "address": "1260 Dufferin St",
+  "latitude": 43.667315,
+  "longitude": -79.439271,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny (Unsupervised)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/260/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 773,
+  "name": "Wedgewood Park - Etobicoke",
+  "address": "15 Swan Ave",
+  "latitude": 43.645039,
+  "longitude": -79.547827,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/773/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 873,
+  "name": "West Deane Park",
+  "address": "400 Martin Grove Road",
+  "latitude": 43.663398,
+  "longitude": -79.559076,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child (Girls)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny: Adult (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/873/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 2642,
+  "name": "West Mall Outdoor Rink - Dennis Flynn Park",
+  "address": "370 The West Mall",
+  "latitude": 43.641695,
+  "longitude": -79.566014,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Ringette",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/2642/rink.jpg",
+  "surfaces": [
+   "outdoorBoards",
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 876,
+  "name": "Westgrove Rink",
+  "address": "15 Redgrave Dr",
+  "latitude": 43.682904,
+  "longitude": -79.568114,
+  "isIndoor": false,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate (Unsupervised)",
+   "Shinny (Unsupervised)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/876/rink.jpg",
+  "surfaces": [
+   "outdoorOpen"
+  ]
+ },
+ {
+  "id": 2007,
+  "name": "Weston Lions Recreation Arena",
+  "address": "2125 Lawrence Ave W",
+  "latitude": 43.69789,
+  "longitude": -79.517735,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom",
+   "Change room"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/2007/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 874,
+  "name": "Westway - Outdoor Rink",
+  "address": "175 The Westway",
+  "latitude": 43.688658,
+  "longitude": -79.541722,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny: Child",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult (Unsupervised)",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/874/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 3495,
+  "name": "William H. Bolton Arena",
+  "address": "40 Rossmore Rd",
+  "latitude": 43.67077,
+  "longitude": -79.415587,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom",
+   "Change room"
+  ],
+  "advertised": [],
+  "photo": "https://www.toronto.ca/ext/pfr/img/3495/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ },
+ {
+  "id": 306,
+  "name": "Withrow Park",
+  "address": "725 Logan Ave",
+  "latitude": 43.674583,
+  "longitude": -79.34801,
+  "isIndoor": false,
+  "amenities": [
+   "Change room",
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Leisure Skate (Unsupervised)",
+   "Shinny",
+   "Shinny: Child (Girls)",
+   "Shinny: Child with Caregiver",
+   "Shinny: Youth",
+   "Shinny: Adult",
+   "Shinny (Women)"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/306/rink.jpg",
+  "surfaces": [
+   "outdoorBoards"
+  ]
+ },
+ {
+  "id": 778,
+  "name": "York Mills Arena",
+  "address": "2539 Bayview Ave",
+  "latitude": 43.747598,
+  "longitude": -79.383509,
+  "isIndoor": true,
+  "amenities": [
+   "Washroom"
+  ],
+  "advertised": [
+   "Leisure Skate",
+   "Shinny: Child with Caregiver"
+  ],
+  "photo": "https://www.toronto.ca/ext/pfr/img/778/rink.jpg",
+  "surfaces": [
+   "indoor"
+  ]
+ }
+]
